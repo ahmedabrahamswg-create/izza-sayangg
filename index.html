@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Valentine Surprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="main-container">
+        <!-- HALALMAN AWAL: PROFIL & TOMBOL LANJUT -->
+        <div id="intro-container">
+            <div class="profile-circle">
+                <!-- Ganti profile.jpg dengan nama foto di laptopmu -->
+                <img src="profile.jpg" alt="Foto Profil" id="profile-pic">
+            </div>
+            <div class="names">
+                <p class="from-text">Dari: [AHMAD IBRAHIM]</p>
+                <p class="to-text">Untuk: [IZZA MAR'ATUL AZALIA🤍]</p>
+            </div>
+            <button id="start-btn" onclick="startProject()">LANJUT</button>
+        </div>
+
+        <!-- HALAMAN AMPLOP (HIDDEN AWALNYA) -->
+        <div id="letter-container" class="hidden" onclick="openLetter()">
+            <img src="https://png.pngtree.com/png-clipart/20240209/ourmid/pngtree-love-envelopes-png-image_11618577.png" alt="Envelope" class="envelope">
+            <p class="letter-text">♡ Letter For You ♡</p>
+        </div>
+
+        <!-- HALAMAN KARTU -->
+        <div id="valentine-card" class="hidden">
+            <div class="card-header">
+                <span>LOVE</span>
+                <div class="window-controls">_ □ X</div>
+            </div>
+            <div class="card-body">
+                <h2 id="question">appakah kamu bisa memegang janji aku ay..?</h2>
+                <h5 id="sub-question">kalau terpaksa tekan no aj!!</h5>
+                
+                <div class="gif-container">
+                    <img id="cat-gif" src="https://media.tenor.com/tdeVEqmiDBAAAAAj/cutie-cat.gif" alt="Cat GIF">
+                    <img id="loading-love" class="hidden" src="https://media.tenor.com/4NhqI8XyoPwAAAAi/quby-hearts.gif" alt="Loading Love" style="width: 80px;">
+                </div>
+
+                <div class="btn-group">
+                    <button id="yes-btn" onclick="sayYes()">YES</button>
+                    <button id="no-btn" onmouseover="moveNoButton()" onclick="moveNoButton()">NO</button>
+                </div>
+
+                <p id="final-message" class="hidden">terima kasih sudah menerima janjiku Aku nggak berubah karena mau menjauh dari kamu.Aku berubah karena aku pengen jadi versi terbaik dari diri aku sendiri.Aku tetap mau kita dekat, tetap mau cerita, tetap mau bareng… Cuma mungkin sekarang aku juga lagi belajar buat masa depan aku. Kalau suatu hari nanti kita masih sama-sama di jalan yang sama, aku bakal sangat bersyukur.Dan kalaupun kita diuji jarak atau waktu, aku cuma berharap… kita nggak jadi asing 🤍🤍</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
